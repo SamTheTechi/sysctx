@@ -3,11 +3,11 @@
 import prompts from "prompts";
 import os from "os";
 import chalk from "chalk";
-import { CONSTANT } from "./core/constant";
-import type { Response } from "./core/constant";
-import { windows } from "./platforms/windows";
-import { mac } from "./platforms/darwin";
-import { linux } from "./platforms/linux";
+import { CONSTANT } from "./core/constant.js";
+import type { Response } from "./core/constant.js";
+import { windows } from "./platforms/windows.js";
+import { mac } from "./platforms/darwin.js";
+import { linux } from "./platforms/linux.js";
 
 
 async function main(): Promise<void> {

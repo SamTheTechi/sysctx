@@ -19,11 +19,11 @@
     "system",
     "context"
   ],
-  "author": "[Your Name]",
+  "author": "SamTheTechi",
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "[Your Repository URL]"
+    "url": "https://github.com/SamTheTechi/sysctx"
   },
   "devDependencies": {
     "@types/chalk": "latest",

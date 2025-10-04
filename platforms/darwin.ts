@@ -1,6 +1,6 @@
-import type { Response } from "../core/constant";
-import { CONSTANT } from "../core/constant";
-import { runCmd } from "../core/run_command";
+import type { Response } from "../core/constant.js";
+import { CONSTANT } from "../core/constant.js";
+import { runCmd } from "../core/run_command.js";
 
 export function mac(response: Response): void {
   switch (response.action) {
